@@ -1,6 +1,13 @@
+:root {
+  --accent: #4434da;
+  --offblack: #221e1c;
+  --offwhite: #d5d0ca;
+}
+
 * {
 	margin: 0;
 	padding: 0;
+  color: var(--offblack);
 }
 
 h2 {
@@ -10,14 +17,15 @@ h2 {
 h1 {
 	font-family: 'Spectral', Georgia, serif;
 	font-weight: 600;
-	font-size: 60px;
+	font-size: 70px;
 	text-align: right;
 	padding-right: 10vw;
-	padding-top: 10vh;
 }
 
 .quote {
-	text-align: center;
+	text-align: left;
+  font-size: 25px;
+  color: var(--offwhite);
 }
 .sideText {
 	display: block;
@@ -26,21 +34,28 @@ h1 {
 	position: absolute;
 	right: 0px;
 	font-size: 2.5vh;
+  color: var(--offwhite);
 }
 
 .accent {
-	color: blue;
+	color: var(--accent);
+}
+.verticalDivider {
+  display: flex;
+  flex-direction: column;
+  height: 75vh;
+  justify-content: space-between;
 }
 
 .sections {
-	padding-top: 30vh;
 	display: flex;
 	flex-direction: row;
 	justify-content: space-evenly;
+  margin-bottom: 20vh;
 }
 
 .topBar {
-	background-color: blue;
+	background-color: #4434da;
 	color: white;
 	height: max-content;
 	position: relative;
