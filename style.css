@@ -8,11 +8,16 @@
 	margin: 0;
 	padding: 0;
   color: var(--offblack);
+  font-family: 'Karla', Arial, sans-serif;
+}
+
+body {
+  background-color: var(--offwhite)
 }
 
 h2 {
 	font-family: 'Spectral', Georgia, serif;
-	font-weight: 600;
+	font-weight: 500;
 }
 h1 {
 	font-family: 'Spectral', Georgia, serif;
@@ -40,6 +45,9 @@ h1 {
 .accent {
 	color: var(--accent);
 }
+.spec {
+  font-family: 'Spectral', Georgia, serif;
+}
 .verticalDivider {
   display: flex;
   flex-direction: column;
@@ -51,7 +59,7 @@ h1 {
 	display: flex;
 	flex-direction: row;
 	justify-content: space-evenly;
-  margin-bottom: 20vh;
+  margin-bottom: 15vh;
 }
 
 .topBar {
@@ -63,4 +71,34 @@ h1 {
 	display: flex;
 	align-items: center;
 	justify-content: center;
+}
+
+.sectionBox {
+  display: flex;
+  flex-direction: row;
+  align-items: end;
+}
+
+.sectionBox h3 {
+	font-family: 'Spectral', Georgia, serif;
+  font-weight: 400;
+  transform: rotate(-90deg);
+  height: max-content;
+  font-size: 30px;
+  padding-left: 10px;
+}
+
+.bar {
+  height: 25vh;
+  width: 3px;
+  background-color: var(--accent);
+  margin-right: 10px;
+}
+
+.work a {
+  margin-left: 15px;
+  text-decoration: none;
+  display: block;
+  font-size: 30px;
+  margin-top: 40px;
 }
