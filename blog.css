@@ -16,6 +16,11 @@ body {
   background-color: var(--offwhite)
 }
 
+.postBody {
+  width: 80vw;
+  margin-bottom: 40vh;
+}
+
 h2 {
 	font-family: 'Spectral', Georgia, serif;
 	font-weight: 500;
@@ -29,6 +34,13 @@ h1 {
 	font-size: 30px;
 	padding-right: 10vw;
 	margin-top: 20vh;
+  margin-bottom: 10px;
+}
+
+h3 {
+  color: #545251;
+  font-weight: 400;
+  margin-bottom: 20px;
 }
 
 .column {
@@ -38,11 +50,14 @@ h1 {
 	justify-content: start;
 }
 
-.postBody {
-	width: 50vw;
-	margin-bottom: 40vh;
-}
 
 .postBody p {
   margin-bottom: 1.75em; /* Adjust to taste */
+}
+
+@media (min-width: 768px) {
+  .postBody {
+    width: 50vw;
+    margin-bottom: 40vh;
+  }
 }
