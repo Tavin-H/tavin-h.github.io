@@ -15,10 +15,6 @@ body {
   background-color: var(--offwhite)
 }
 
-h2 {
-	font-family: 'Spectral', Georgia, serif;
-	font-weight: 500;
-}
 h1 {
 	font-family: 'Spectral', Georgia, serif;
 	font-weight: 600;
@@ -27,6 +23,16 @@ h1 {
 	padding-right: 10vw;
 }
 
+h2 {
+	font-family: 'Spectral', Georgia, serif;
+	font-weight: 500;
+}
+
+h3 {
+	font-size: 30px;
+
+	color: grey;
+}
 .quote {
 	text-align: left;
   font-size: 25px;
